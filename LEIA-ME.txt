@@ -1,0 +1,31 @@
+ARQUIVOS INTERLIGADOS - LOBA DRINKS
+
+Arquivos principais:
+- index.html
+- cardapio.html
+- servicos.html
+- faq.html
+
+CSS separado:
+- index.css
+- cardapio.css
+- servicos.css
+- faq.css
+
+IMPORTANTE:
+1. Extraia o ZIP inteiro antes de abrir o site.
+2. Mantenha todos os arquivos HTML, CSS e a pasta img/ na mesma pasta.
+3. Abra o arquivo index.html.
+4. Os links do menu foram ajustados para:
+   - ./index.html
+   - ./cardapio.html
+   - ./servicos.html
+   - ./faq.html
+   - ./index.html#products
+   - ./index.html#about
+   - ./index.html#calculadora
+   - ./index.html#contact
+
+Se abrir só o index.html isolado, fora da pasta dos outros arquivos, os links não vão encontrar cardapio.html, servicos.html e faq.html.
+
+Atualização: o logo oficial foi incluído em img/logo/logo-loba-drinks-oficial.png e aplicado nas páginas index.html, cardapio.html, servicos.html e faq.html.

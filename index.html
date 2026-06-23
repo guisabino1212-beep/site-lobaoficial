@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loba Drinks - Licores Artesanais</title>
+    
+    <!-- Fontes -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,600&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=Inter:wght@300;400;600&family=Georgia&display=swap" rel="stylesheet">
+    
+    <!-- Particles.js para o banner de bolinhas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+        <link rel="stylesheet" href="./index.css">
+    <link rel="icon" type="image/png" href="img/logo/logo-loba-drinks-oficial.png">
+</head>
+<body>
+
+    <!-- Banner de Bolinhas Animado -->
+    <div id="particles-js"></div>
+
+    <div class="content-wrapper">
+        <!-- NAV -->
+        <nav>
+            <div class="nav-inner">
+                <a class="nav-brand" href="./index.html" aria-label="Loba Drinks - Início">
+<div class="wolf-mark index-inline-1">
+                    <img src="img/logo/logo-loba-drinks-oficial.png" alt="Loba Drinks logo" class="index-inline-2" />
+                </div>
+                    <div>
+                        <div class="brand-name">Loba Drinks</div>
+                        <div class="brand-sub">Alquimia & Coquetelaria</div>
+                    </div>
+                </a>
+                <button type="button" class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="nav-links" id="navLinks">
+<a href="./index.html#products">Sabores</a>
+                    <a href="./cardapio.html">Cardápio</a>
+                    <a href="./servicos.html">Serviços</a>
+<a href="./index.html#about">Sobre</a>
+<a href="./index.html#calculadora">Orçamento</a>
+
+                    <a href="./index.html#contact">Contato</a>
+<a href="./faq.html">Dúvidas</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <section class="hero">
+            <span class="eyebrow">🐺 Instinto & Sofisticação</span>
+            <h1 class="hero-title">Loba<br><em>Drinks</em></h1>
+            <p class="hero-desc">Licores Artesanais Cremosos, Intensos e Irresistíveis — criados com ingredientes selecionados e produção artesanal</p>
+            <div class="hero-line"></div>
+            <div class="btn-group">
+                <a href="./index.html#products" class="btn btn-secondary">Conheça os Sabores</a>
+            </div>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section id="products">
+            <div class="container">
+                <span class="section-label">Nossa Coleção</span>
+                <h2 class="section-title">Nossos <em>Sabores</em></h2>
+                <div class="section-rule"></div>
+
+                <div class="products-grid" id="productsGrid">
+                    <div class="flip-card card-orange" data-flip>
+                        <div class="flip-inner" role="button" tabindex="0" aria-label="Virar card: Rastro Tropical">
+                            <div class="flip-front">
+                                <img src="img/sabores/WhatsApp Image 2026-06-01 at 15.00.10 (1).jpeg" alt="Rastro Tropical" />
+                                <span class="product-rating">★★★★★</span>
+                                <div class="product-card-content">
+                                    <div class="product-tag">Frescor Selvagem</div>
+                                    <div class="product-name">Rastro Tropical</div>
+                                    <div class="product-flavor">Laranja e Coentro Exótico</div>
+                                    <div class="product-hint">Toque para ver ↗</div>
+                                </div>
+                                <span class="product-sparkle">✦</span>
+                            </div>
+                            <div class="flip-back">
+                                <div class="back-title">Rastro Tropical</div>
+                                <div class="back-sub">Laranja &amp; Coentro Exótico</div>
+                                <div class="back-desc">
+                                    Licor de laranja com toque de coentro — um frescor exótico que persegue o paladar.
+                                </div>
+                                <div class="back-hint">Clique para voltar</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card card-green" data-flip>
+                        <div class="flip-inner" role="button" tabindex="0" aria-label="Virar card: Âmbar da Selva">
+                            <div class="flip-front">
+                                <img src="img/sabores/WhatsApp Image 2026-06-01 at 15.00.10.jpeg" alt="Âmbar da Selva" />
+                                <span class="product-rating">★★★★★</span>
+                                <div class="product-card-content">
+                                    <div class="product-tag">Equilíbrio Tropical</div>
+                                    <div class="product-name">Âmbar da Selva</div>
+                                    <div class="product-flavor">Maracujá e Chocolate Branco</div>
+                                    <div class="product-hint">Toque para ver ↗</div>
+                                </div>
+                                <span class="product-sparkle">✦</span>
+                            </div>
+                            <div class="flip-back">
+                                <div class="back-title">Âmbar da Selva</div>
+                                <div class="back-sub">Maracujá &amp; Chocolate Branco</div>
+                                <div class="back-desc">
+                                    Equilíbrio perfeito entre o ácido do maracujá e a doçura do chocolate branco.
+                                </div>
+                                <div class="back-hint">Clique para voltar</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card card-purple" data-flip>
+                        <div class="flip-inner" role="button" tabindex="0" aria-label="Virar card: Sangue de Cacau">
+                            <div class="flip-front">
+                                <img src="img/sabores/WhatsApp Image 2026-06-01 at 15.00.09.jpeg" alt="Sangue de Cacau" />
+                                <span class="product-rating">★★★★★</span>
+                                <div class="product-card-content">
+                                    <div class="product-tag">Intensidade Pura</div>
+                                    <div class="product-name">Sangue de Cacau</div>
+                                    <div class="product-flavor">Chocolate Intenso 50% Cacau</div>
+                                    <div class="product-hint">Toque para ver ↗</div>
+                                </div>
+                                <span class="product-sparkle">✦</span>
+                            </div>
+                            <div class="flip-back">
+                                <div class="back-title">Sangue de Cacau</div>
+                                <div class="back-sub">Chocolate Intenso 50% Cacau</div>
+                                <div class="back-desc">
+                                    A força do chocolate em sua forma mais pura e potente. Base 50% cacau com textura aveludada.
+                                </div>
+                                <div class="back-hint">Clique para voltar</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card card-amber" data-flip>
+                        <div class="flip-inner" role="button" tabindex="0" aria-label="Virar card: Ouro da Alcatéia">
+                            <div class="flip-front">
+                                <img src="img/sabores/WhatsApp Image 2026-06-01 at 15.00.09 (1).jpeg" alt="Ouro da Alcatéia" />
+                                <span class="product-rating">★★★★★</span>
+                                <div class="product-card-content">
+                                    <div class="product-tag">Tradição Aveludada</div>
+                                    <div class="product-name">Ouro da Alcatéia</div>
+                                    <div class="product-flavor">Doce de Leite Cremoso</div>
+                                    <div class="product-hint">Toque para ver ↗</div>
+                                </div>
+                                <span class="product-sparkle">✦</span>
+                            </div>
+                            <div class="flip-back">
+                                <div class="back-title">Ouro da Alcatéia</div>
+                                <div class="back-sub">Doce de Leite Cremoso</div>
+                                <div class="back-desc">
+                                    Licor cremoso com doce de leite aveludado e inesquecível até o último gole.
+                                </div>
+                                <div class="back-hint">Clique para voltar</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="index-inline-3">
+                    <p class="index-inline-4">✨ E outros sabores exclusivos aguardam você ✨</p>
+                    <a href="https://wa.me/5511951253897?text=Olá!%20Gostaria%20de%20provar%20os%20licores%20da%20Loba%20Drinks!" class="btn btn-primary" target="_blank">🛒 Peça Agora</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <div class="container">
+                <div class="about-layout">
+                    <div class="about-photo">
+                        <img src="img/fundador/grok-image-f48827ab-b9fe-4d17-99d8-db12cddd8555.jpg" alt="Fundadores Loba Drinks">
+                    </div>
+
+                    <div class="about-story">
+                        <div class="about-story-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20.8 4.6c-1.5-1.5-4-1.5-5.5 0L12 7.9 8.7 4.6c-1.5-1.5-4-1.5-5.5 0s-1.5 4 0 5.5L12 18.9l8.8-8.8c1.5-1.5 1.5-4 0-5.5z"></path>
+                            </svg>
+                            <span>O Nascimento da Alcateia</span>
+                        </div>
+
+                        <p class="about-lead">A Loba Drinks nasceu do desejo de transformar a coquetelaria em um ato de celebração da liberdade e da identidade. Criada por e para a comunidade LGBTQIAPN+, a marca surgiu para preencher uma lacuna no mercado de eventos.</p>
+
+                        <p class="about-muted">O nome "Loba" vem do instinto — aquela força visceral que nos move a sermos autênticos e a protegermos nossa alcateia. Começamos na cozinha, desenvolvendo nossos próprios licores artesanais e xaropes originais.</p>
+
+                        <p class="about-muted">Hoje, cruzamos distâncias para levar uma estrutura itinerante vibrante, iluminada a neon, onde corpos e identidades dissidentes são celebradas com respeito e sofisticação.</p>
+
+                        <div class="about-ritual-box">
+                            <em>"Não servimos apenas bebidas. Criamos rituais."</em>
+                            <strong>Siga seu instinto. Beba Loba.</strong>
+                        </div>
+
+                        <div class="about-pride-bars" aria-hidden="true">
+                            <span></span><span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALCULATOR -->
+        <section id="calculadora" class="index-inline-5">
+            <div class="container index-inline-6">
+                <span class="section-label">Planejamento</span>
+                <h2 class="section-title">Calculadora de <em>Orçamento</em></h2>
+                <div class="section-rule"></div>
+            </div>
+
+            
+
+            <div class="calc-container">
+                <!-- Formulário -->
+                <div class="calc-card">
+                    <div class="calc-header">
+                        <div class="calc-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="16" y2="14"/><line x1="8" y1="18" x2="16" y2="18"/></svg>
+                        </div>
+                        <h2>Preencha os dados</h2>
+                    </div>
+
+                    <div class="calc-form-group">
+                        <label>Seu Nome</label>
+                        <input type="text" id="calc-nome" placeholder="Ex: João Silva">
+                    </div>
+
+                    <div class="calc-row">
+                        <div class="calc-form-group">
+                            <label>Data do Evento</label>
+                            <input type="date" id="calc-data">
+                        </div>
+                        <div class="calc-form-group">
+                            <label>Duração (Horas)</label>
+                            <select id="calc-duracao">
+                                <option value="5">5 horas</option>
+                                <option value="6">6 horas</option>
+                                <option value="7">7 horas</option>
+                                <option value="8">8 horas</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="calc-form-group">
+                        <label>Nº de Pessoas</label>
+                        <input type="number" id="calc-pessoas" placeholder="Ex: 50" min="1">
+                    </div>
+
+                    <div class="calc-form-group">
+                        <label>Plano</label>
+                        <select id="calc-plano">
+                            <option value="alquimia">Alquimia da Alcateia</option>
+                            <option value="trilha">Trilha dos Sentidos</option>
+                            <option value="legado">Legado da Alcateia</option>
+                        </select>
+                    </div>
+
+                    <button class="btn-calculate" onclick="executarCalculo()">Calcular Orçamento</button>
+                </div>
+
+                <!-- Resultado -->
+                <div class="calc-card">
+                    <h2 class="result-title">Estimativa de Orçamento</h2>
+
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <div class="label">Cliente</div>
+                            <div class="value" id="calc-res-cliente">---</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="label">Data</div>
+                            <div class="value" id="calc-res-data">---</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="label">Duração</div>
+                            <div class="value" id="calc-res-duracao">---</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="label">Pessoas</div>
+                            <div class="value" id="calc-res-pessoas">---</div>
+                        </div>
+                    </div>
+
+                    <div class="info-item index-inline-7">
+                        <div class="label">Plano</div>
+                        <div class="value" id="calc-res-plano">---</div>
+                    </div>
+
+                    <div class="total-box">
+                        <div class="total-label">Estimativa Total</div>
+                        <div class="total-value" id="calc-total-display">R$ 0</div>
+                        <div class="disclaimer">* Valor estimado. Confirme detalhes pelo WhatsApp.</div>
+                    </div>
+
+                    <a href="#" id="calc-whatsapp-link" target="_blank" class="btn-whatsapp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Enviar pelo WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <script>
+                function executarCalculo() {
+                    const precosCalc = {
+                        alquimia: { 5: 35, 6: 40, 7: 45, 8: 50 },
+                        trilha: { 5: 40, 6: 46, 7: 52, 8: 58 },
+                        legado: { 5: 45, 6: 52, 7: 59, 8: 66 }
+                    };
+
+                    const nomesPlanosCalc = {
+                        alquimia: "Alquimia da Alcateia",
+                        trilha: "Trilha dos Sentidos",
+                        legado: "Legado da Alcateia"
+                    };
+
+                    const nome = document.getElementById('calc-nome').value || "Não informado";
+                    const dataInput = document.getElementById('calc-data').value;
+                    const duracao = document.getElementById('calc-duracao').value;
+                    const pessoas = parseInt(document.getElementById('calc-pessoas').value) || 0;
+                    const planoKey = document.getElementById('calc-plano').value;
+
+                    let dataFormatada = "---";
+                    if (dataInput) {
+                        const [ano, mes, dia] = dataInput.split('-');
+                        dataFormatada = `${dia}/${mes}/${ano}`;
+                    }
+
+                    const precoPorPessoa = precosCalc[planoKey][duracao];
+                    const total = precoPorPessoa * pessoas;
+
+                    document.getElementById('calc-res-cliente').innerText = nome;
+                    document.getElementById('calc-res-data').innerText = dataFormatada;
+                    document.getElementById('calc-res-duracao').innerText = duracao + "h";
+                    document.getElementById('calc-res-pessoas').innerText = pessoas;
+                    document.getElementById('calc-res-plano').innerText = nomesPlanosCalc[planoKey];
+
+                    document.getElementById('calc-total-display').innerText = "R$ " + total.toLocaleString('pt-BR');
+
+                    const mensagem = `Olá! Gostaria de um orçamento.\n\nCliente: ${nome}\nData: ${dataFormatada}\nDuração: ${duracao}h\nPessoas: ${pessoas}\nPlano: ${nomesPlanosCalc[planoKey]}\nTotal Estimado: R$ ${total.toLocaleString('pt-BR')}`;
+                    const linkWhatsapp = `https://wa.me/5511951253897?text=${encodeURIComponent(mensagem)}`;
+                    document.getElementById('calc-whatsapp-link').href = linkWhatsapp;
+                }
+            </script>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <div class="container">
+                <span class="section-label">Fale Conosco</span>
+                <h2 class="section-title">Entre em <em>Contato</em></h2>
+                <div class="section-rule"></div>
+
+                <div class="contact-grid">
+                    <div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <div class="contact-label">WhatsApp</div>
+                                <a href="https://wa.me/5511951253897" class="contact-val" target="_blank">(11) 95125-3897</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <div class="contact-label">Email</div>
+                                <a href="mailto:lobadrinks@gmail.com" class="contact-val">lobadrinks@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <div class="contact-label">Localização</div>
+                                <span class="contact-val">São Paulo — SP</span>
+                            </div>
+                        </div>
+                        <div class="index-inline-8">
+                            <div class="index-inline-9">Siga-nos</div>
+                            <div class="social-links">
+                                <a href="https://instagram.com/loba_drinks" target="_blank" class="social-btn" aria-label="Instagram">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                                        <path d="M16.5 7.5h.01" />
+                                        <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="index-inline-10">
+                        <p class="index-inline-11">Quer fazer um pedido, contratar o bartender para seu evento ou tirar dúvidas? Entre em contato pelo WhatsApp — respondemos rapidinho! 🐺</p>
+                        <a href="https://wa.me/5511951253897?text=Olá!%20Gostaria%20de%20reservar%20o%20bartender%20da%20Loba%20Drinks" class="btn btn-primary index-inline-12" target="_blank">💬 Reserve pelo WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+<div class="footer-wolf index-inline-13">
+            <img src="img/logo/logo-loba-drinks-oficial.png" alt="Loba Drinks logo" class="index-inline-2" />
+        </div>
+            <div class="footer-brand">Loba Drinks</div>
+            <div class="footer-sub">Alquimia & Coquetelaria</div>
+            <div class="footer-copy">© 2026 Loba Drinks. Todos os direitos reservados.</div>
+            <div class="index-inline-14">"Feito com o coração da alcateia" ✨</div>
+            <div class="footer-legal">⚠️ Beba com responsabilidade. Venda proibida para menores de 18 anos.</div>
+        </footer>
+    </div>
+
+    <script>
+        /* Configuração do Banner de Bolinhas (Particles.js) */
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {
+                    "value": 100,
+                    "density": { "enable": true, "value_area": 800 }
+                },
+                "color": { "value": ["#ffffff", "#8b5cf6", "#d8b4fe"] },
+                "shape": { "type": "circle" },
+                "opacity": {
+                    "value": 0.5,
+                    "random": true,
+                    "anim": { "enable": true, "speed": 1, "opacity_min": 0.1, "sync": false }
+                },
+                "size": {
+                    "value": 3,
+                    "random": true,
+                    "anim": { "enable": false }
+                },
+                "line_linked": { "enable": false },
+                "move": {
+                    "enable": true,
+                    "speed": 1.5,
+                    "direction": "none",
+                    "random": true,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false,
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": { "enable": true, "mode": "bubble" },
+                    "onclick": { "enable": true, "mode": "push" },
+                    "resize": true
+                },
+                "modes": {
+                    "bubble": { "distance": 200, "size": 6, "duration": 2, "opacity": 0.8 },
+                    "push": { "particles_nb": 4 }
+                }
+            },
+            "retina_detect": true
+        });
+
+        /* MENU TOGGLE */
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        /* FLIP 3D CARDS */
+        const flipCards = document.querySelectorAll('[data-flip]');
+        flipCards.forEach(card => {
+            const inner = card.querySelector('.flip-inner');
+            if (!inner) return;
+
+            const toggle = () => {
+                card.classList.toggle('is-flipped');
+            };
+
+            inner.addEventListener('click', (e) => {
+                e.preventDefault();
+                toggle();
+            });
+
+            inner.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggle();
+                }
+            });
+        });
+
+
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+
+            // Ao clicar em qualquer item do menu, fecha o menu e deixa o browser navegar normalmente.
+            navLinks.querySelectorAll('a').forEach(a => {
+                a.addEventListener('click', (e) => {
+                    const href = a.getAttribute('href') || '';
+
+                    // Se for só scroll interno, intercepta.
+                    if (href.startsWith('#')) {
+                        e.preventDefault();
+                        navLinks.classList.remove('active');
+
+                        const id = href.slice(1);
+                        const target = document.getElementById(id);
+                        if (target) {
+                            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        }
+                        return;
+                    }
+
+                    // Para links de outra página (ex: servicos.html), não interferir.
+                    navLinks.classList.remove('active');
+                });
+            });
+
+        }
+
+
+        /* CALENDAR */
+        let currentDate = new Date();
+        let selectedDate = null;
+
+        function toggleCal() {
+            const dropdown = document.getElementById('calDropdown');
+            dropdown.classList.toggle('active');
+            if (dropdown.classList.contains('active')) {
+                renderCalendar();
+            }
+        }
+
+        function renderCalendar() {
+            const year = currentDate.getFullYear();
+            const month = currentDate.getMonth();
+            const firstDay = new Date(year, month, 1);
+            const lastDay = new Date(year, month + 1, 0);
+            const daysInMonth = lastDay.getDate();
+            const startingDayOfWeek = firstDay.getDay();
+
+            const monthLabel = currentDate.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' });
+            document.getElementById('calMonthLabel').textContent = monthLabel.charAt(0).toUpperCase() + monthLabel.slice(1);
+
+            const calGrid = document.getElementById('calGrid');
+            calGrid.innerHTML = '';
+
+            for (let i = 0; i < startingDayOfWeek; i++) {
+                const emptyCell = document.createElement('button');
+                emptyCell.disabled = true;
+                emptyCell.style.visibility = 'hidden';
+                calGrid.appendChild(emptyCell);
+            }
+
+            for (let day = 1; day <= daysInMonth; day++) {
+                const dayButton = document.createElement('button');
+                dayButton.textContent = day;
+                dayButton.onclick = () => selectDate(day);
+                calGrid.appendChild(dayButton);
+            }
+        }
+
+        function changeMonth(offset) {
+            currentDate.setMonth(currentDate.getMonth() + offset);
+            renderCalendar();
+        }
+
+        function selectDate(day) {
+            selectedDate = new Date(currentDate.getFullYear(), currentDate.getMonth(), day);
+            const dateStr = selectedDate.toLocaleDateString('pt-BR');
+            document.getElementById('calDisplay').textContent = dateStr;
+            document.getElementById('calDropdown').classList.remove('active');
+        }
+
+        /* CALCULATOR */
+        function calcular() {
+            const nome = document.getElementById('nome').value;
+            const horas = parseInt(document.getElementById('horas').value);
+            const pessoas = parseInt(document.getElementById('pessoas').value);
+            const pacote = parseInt(document.getElementById('pacote').value);
+
+            if (!nome || !pessoas || !selectedDate) {
+                alert('Por favor, preencha todos os campos!');
+                return;
+            }
+
+            const total = pessoas * pacote;
+
+            document.getElementById('rNome').textContent = nome;
+            document.getElementById('rData').textContent = selectedDate.toLocaleDateString('pt-BR');
+            document.getElementById('rHoras').textContent = horas + ' horas';
+            document.getElementById('rPessoas').textContent = pessoas;
+            document.getElementById('rPacote').textContent = 'R$ ' + pacote + '/pessoa';
+            document.getElementById('rTotal').textContent = 'R$ ' + total.toLocaleString('pt-BR');
+
+            document.getElementById('resultPlaceholder').style.display = 'none';
+            document.getElementById('resultPanel').classList.add('active');
+
+            const mensagem = `Olá! Gostaria de contratar a Loba Drinks para meu evento:\n\nNome: ${nome}\nData: ${selectedDate.toLocaleDateString('pt-BR')}\nDuração: ${horas} horas\nPessoas: ${pessoas}\nPlano: R$ ${pacote}/pessoa\nTotal Estimado: R$ ${total.toLocaleString('pt-BR')}`;
+            const whatsLink = `https://wa.me/5511951253897?text=${encodeURIComponent(mensagem)}`;
+            document.getElementById('whatsLink').href = whatsLink;
+        }
+    </script>
+</body>
+</html>
